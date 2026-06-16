@@ -1,0 +1,17 @@
+.menuvertical{
+    list-style: none;
+    padding: 10px 20px;
+}
+
+.menuvertical li a{
+    display: block;
+    text-decoration: none;
+    color: #fff3cd;
+    line-height: 20px;
+    padding: 10px 20px;
+}
+.menuvertical li a:hover{
+    background: #ffcc00; 
+    color: #b71c1c;
+    
+}

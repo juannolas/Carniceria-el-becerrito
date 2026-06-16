@@ -1,0 +1,351 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #fff8d6, #ffe082);
+}
+
+.contenedor {
+    width: 90%;
+    margin: 0 auto;
+    background-color: #eee;
+    border: 1px solid gray;
+    box-shadow: 5px 5px 10px black;
+    display: grid;
+    gap: 3px;
+    border-radius: 4px;
+    grid-template:
+        "header" 240px
+        "nav" 40px
+        "aside" 400px
+        "main" 400px
+        "footer" 40px;
+}
+
+.item {
+    background: #fffafc;
+    width: 100%;
+}
+
+.item-1 {
+    grid-area: header;
+    background-image: url("../IMG/61344f25-37a3-4cdf-9020-3d151867cd98.jpg");
+    font-family: Arial, sans-serif;
+    background-color: #ffd54f;
+    color: #b71c1c;
+    background-size: 100% 100%;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.item-2 {
+    grid-area: nav;
+    background-color: #fbc02d;
+}
+
+.item-3 {
+    grid-area: aside;
+    background-color: white;
+}
+
+.item-4 {
+    background-image: url("../img/fondoPvZ.jpg");
+    background-size: cover;
+    grid-area: main;
+    background-color: #fffde7;
+    border: 2px solid #ffd54f;
+    border-radius: 5px;
+    overflow: auto;
+}
+
+.item-4 h3{
+    margin-bottom: 20px;
+}
+
+.item-4 p{
+    margin-bottom: 15px;
+}
+
+.item-4 iframe{
+    display: block;
+    margin: 20px auto;
+    max-width: 100%;
+}
+
+.item-5 {
+    grid-area: footer;
+    background: #fbc02d;
+}
+
+.item-5 p {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 12px;
+    text-align: center;
+    color: #5d4037;
+    text-shadow: 2px 2px 5px black;
+}
+
+@media (min-width: 600px) {
+    .contenedor {
+        grid-template:
+            "header header" 240px
+            "nav nav" 40px
+            "aside main" 400px
+            "footer footer" 40px / 250px auto;
+    }
+}
+
+@media (min-width: 900px) {
+    .contenedor {
+        grid-template:
+            "header header header" 255px
+            "nav main aside" 400px
+            "footer footer footer" 40px / 250px auto 180px;
+    }
+}
+
+.logos {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+}
+
+.logo {
+    width: 100%;
+    height: 80px;
+    background-size: 40%;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.logo-1 {
+    background-image: url("../IMG/0bbfc978-ddc0-4714-a36c-db6b894987f7.jpg");
+    background-size: 55%;
+    background-position: center;
+    background-repeat: no-repeat;
+
+}
+
+.logo-2 {
+    background-image: url("../IMG/2e671c31-7d2e-4b92-99aa-61e0a6e2f7d1.jpg");
+    background-size: 55%;
+    background-position: center;
+    background-repeat: no-repeat;
+
+}
+
+.logo-3 {
+    background-image: url("../IMG/5e07a6a8-149a-4860-a061-079f33ba7919.jpg");
+    background-size: 55%;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.logo-4 {
+    background-image: url("../IMG/8fe935cc-7957-4192-b876-50dc99143b0d.jpg");
+    background-size: 55%;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.logo-5 {
+    background-image: url("../IMG/364bcd8d-8348-4f9d-a1f6-07cb673c6471.jpg");
+    background-size: 55%;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.imagenDeportivo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 60px;
+}
+
+h3 {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 35px;
+    color: #c62828;
+    text-shadow: 2px 2px 5px black;
+    font-weight: bold;
+    text-align: center;
+}
+
+.titulo {
+    font-family: 'Trebuchet MS', Arial, sans-serif;
+    font-size: 25px;
+    color: orangered;
+    font-weight: bold;
+    padding: 5px;
+}
+
+.contenido {
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 16px;
+    color: gray;
+    text-align: justify;
+    padding: 10px;
+}
+
+.activo {
+    text-decoration: underline;
+}
+
+.contenedorAutos {
+    display: grid;
+    gap: 5px;
+    justify-content: center;
+    grid-template:
+        "auto1 auto2 auto3"
+        "auto4 auto5 auto6"
+        "auto7 auto8 auto9";
+    justify-content: space-evenly;
+    text-align: center;
+}
+
+.autos {
+    width: 220px;
+    height: 260px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: #fff9c4;
+    border: 2px solid #fbc02d;
+    border-radius: 10px;
+    padding: 10px;
+    transition: 0.3s;
+}
+
+.autos img {
+    max-width: 100%;
+    max-height: 170px;
+    object-fit: contain;
+}
+
+.autos p {
+    margin-top: 10px;
+    font-weight: bold;
+    text-align: center;
+    font-size: 14px;
+}
+
+.autos:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 15px #d32f2f;
+}
+
+form {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+}
+
+.columna1,
+.columna2,
+.columna3 {
+    display: flex;
+    flex-direction: column;
+    background: #fff;
+    justify-content: space-around;
+}
+
+.columna2,
+.columna3 {
+    padding-top: 25px;
+}
+
+label {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 10px;
+    font-weight: bold;
+}
+
+form > div {
+    width: 210px;
+}
+
+select,
+input,
+textarea {
+    width: 95%;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 11px;
+    color: darkblue;
+    text-transform: uppercase;
+    line-height: 20px;
+    border: 1px solid #ccc;
+    resize: none;
+}
+
+.contact-section {
+    background-color: #fff;
+    padding: 40px 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    max-width: 600px;
+    margin: 20px auto;
+}
+
+.contact-section h2 {
+    color: #333;
+    margin-bottom: 20px;
+    font-size: 24px;
+}
+
+.contact-section form {
+    display: flex;
+    flex-direction: column;
+}
+
+.contact-section label {
+    margin-bottom: 5px;
+    color: #555;
+}
+
+.contact-section input,
+.contact-section textarea {
+    padding: 10px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 16px;
+}
+
+.contact-section button {
+    padding: 10px 20px;
+    background-color: #333;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.contact-section button:hover {
+    background-color: #555;
+}
+
+.infoContacto{
+    text-align: center;
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: rgba(255,255,255,0.8);
+    border-radius: 15px;
+    box-shadow: 0 0 15px rgba(0,0,0,.2);
+}
+
+.contenido-centro{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 18px;
+    color: gray;
+    margin: 10px 0;
+    text-align: center;
+}
