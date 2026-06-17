@@ -32,7 +32,7 @@ body {
 
 .item-1 {
     grid-area: header;
-    background-image: url("../IMG/61344f25-37a3-4cdf-9020-3d151867cd98.jpg");
+    background-image: url("61344f25-37a3-4cdf-9020-3d151867cd98.jpg");
     font-family: Arial, sans-serif;
     background-color: #ffd54f;
     color: #b71c1c;
@@ -55,7 +55,7 @@ body {
 }
 
 .item-4 {
-    background-image: url("../img/fondoPvZ.jpg");
+    background-image: none;
     background-size: cover;
     grid-area: main;
     background-color: #fffde7;
@@ -125,7 +125,7 @@ body {
 }
 
 .logo-1 {
-    background-image: url("../IMG/0bbfc978-ddc0-4714-a36c-db6b894987f7.jpg");
+    background-image: url("0bbfc978-ddc0-4714-a36c-db6b894987f7.jpg");
     background-size: 55%;
     background-position: center;
     background-repeat: no-repeat;
@@ -133,7 +133,7 @@ body {
 }
 
 .logo-2 {
-    background-image: url("../IMG/2e671c31-7d2e-4b92-99aa-61e0a6e2f7d1.jpg");
+    background-image: url("2e671c31-7d2e-4b92-99aa-61e0a6e2f7d1.jpg");
     background-size: 55%;
     background-position: center;
     background-repeat: no-repeat;
@@ -141,21 +141,21 @@ body {
 }
 
 .logo-3 {
-    background-image: url("../IMG/5e07a6a8-149a-4860-a061-079f33ba7919.jpg");
+    background-image: url("5e07a6a8-149a-4860-a061-079f33ba7919.jpg");
     background-size: 55%;
     background-position: center;
     background-repeat: no-repeat;
 }
 
 .logo-4 {
-    background-image: url("../IMG/8fe935cc-7957-4192-b876-50dc99143b0d.jpg");
+    background-image: url("8fe935cc-7957-4192-b876-50dc99143b0d.jpg");
     background-size: 55%;
     background-position: center;
     background-repeat: no-repeat;
 }
 
 .logo-5 {
-    background-image: url("../IMG/364bcd8d-8348-4f9d-a1f6-07cb673c6471.jpg");
+    background-image: url("364bcd8d-8348-4f9d-a1f6-07cb673c6471.jpg");
     background-size: 55%;
     background-position: center;
     background-repeat: no-repeat;
